@@ -1,0 +1,36 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+
+# Datasets
+data/
+
+# Model artifacts: keep only deployment-required files
+models/*
+!models/tuned_xgboost.pkl
+!models/fraud_threshold.pkl
+
+# Logs and temporary files
+*.log
+.DS_Store
+
+# Empty/incomplete notebooks and experimental notebook artifacts
+notebooks/

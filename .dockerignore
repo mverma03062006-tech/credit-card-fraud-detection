@@ -1,0 +1,17 @@
+.venv/
+venv/
+.git/
+.gitignore
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+notebooks/
+reports/
+data/
+*.csv
+*.ipynb
+*.log
+.DS_Store
